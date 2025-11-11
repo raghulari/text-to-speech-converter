@@ -9,7 +9,6 @@ It converts text into spoken audio using the **Web Speech API** and supports a w
 - 🔊 **Instant Text-to-Speech**
 - 🌍 **Multi-language support**
 - 🗣️ **Select from multiple voices**
-- ⚡ **Runs entirely in your browser**
 - 🧩 **Simple and responsive UI**
 
 ---
