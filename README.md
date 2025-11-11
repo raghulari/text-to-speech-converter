@@ -1,4 +1,4 @@
-# 🌐 Text-to-Speech Multilingual Web App
+# 🌐 Text-to-Speech Converter
 
 A **Text-to-Speech (TTS)** application built using **HTML, CSS, and Vanilla JavaScript**.  
 It converts text into spoken audio using the **Web Speech API** and supports a wide range of languages and voices depending on your browser and operating system.
